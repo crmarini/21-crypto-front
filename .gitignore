@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+ios/pods/
+android/build/
+.env
+dist/
+build/
+/.idea/
