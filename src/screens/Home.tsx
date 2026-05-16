@@ -12,6 +12,7 @@ type RootStackParamList = {
   Categories: undefined;
   Login: undefined;
   Register: undefined;
+  PartnerRegister: undefined;
 };
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList, 'Home'>;
@@ -49,6 +50,13 @@ export default function Home() {
         >
           <Text style={styles.primaryText}>Criar conta grátis</Text>
         </TouchableOpacity>
+
+          <TouchableOpacity
+              style={styles.thirdButton}
+              onPress={() => navigation.navigate('PartnerRegister')}
+          >
+              <Text style={styles.thirdText}>Aceite 21 no seu negócio</Text>
+          </TouchableOpacity>
 
         {/* LOGIN */}
         <TouchableOpacity

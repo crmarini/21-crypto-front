@@ -6,6 +6,7 @@ import Home from './src/screens/Home';
 import Categories from './src/screens/Categories';
 import Login from './src/screens/Login';
 import Register from './src/screens/Register';
+import PartnerRegister from './src/screens/PartnerRegister';
 
 
 // cria depois
@@ -42,6 +43,7 @@ function Routes() {
                     <Stack.Screen name="Register" component={Register} />
                     <Stack.Screen name="Categories" component={Categories} />
                     <Stack.Screen name="PartnerDetail" component={PartnerDetail} />
+                    <Stack.Screen name="PartnerRegister" component={PartnerRegister} />
                 </>
             )}
         </Stack.Navigator>
